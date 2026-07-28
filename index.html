@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VP SERRANO</title>
+  <link rel="icon" type="image/png" href="images/vplogo.png" />
+  <meta name="description" content="VP Serrano Construction Services — We design, build, and maintain residential and commercial spaces across the Philippines." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+ 
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+   <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root { --brand:#0ea5e9; }
+    html { scroll-behavior: smooth; }
+    body { 
+      font-family: Jost,sans-serif;
+     }
+    /* soft card */
+    .card {
+      border-radius: 1rem; /* rounded-2xl */
+      box-shadow: 0 10px 15px -3px rgba(15,23,42,0.1), 0 4px 6px -4px rgba(15,23,42,0.1); /* shadow-lg */
+      background: rgba(255,255,255,0.9); /* bg-white/90 */
+      backdrop-filter: blur(4px); /* backdrop-blur */
+      padding: 1.5rem; /* p-6 */
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 0.75rem; 
+      padding: .5rem 1rem; 
+      /* padding-left: 1.25rem; 
+      padding-right: 1.25rem;
+      padding-top: 0.5rem; 
+      padding-bottom: 0.5rem; */
+      font-weight: 600; 
+    }
+    .btn-primary {
+      color: #fff; /* text-white */
+      background: linear-gradient(135deg, var(--brand), #2563eb);
+      box-shadow: 0 10px 20px rgba(14,165,233,.35);
+    }
+    .btn-outline {
+      border: 1px solid #cbd5e1; /* border-slate-300 */
+      color: #1e293b; /* text-slate-800 */
+      background: transparent;
+    }
+    .section {
+      padding-top: 5rem; /* py-20 */
+      padding-bottom: 5rem;
+    }
+    .tag {
+      font-size: 0.75rem; /* text-xs */
+      font-weight: 500; /* font-medium */
+      padding-left: 0.75rem; /* px-3 */
+      padding-right: 0.75rem;
+      padding-top: 0.25rem; /* py-1 */
+      padding-bottom: 0.25rem;
+      border-radius: 9999px; /* rounded-full */
+      background: #f4f4f4; /* bg-sky-50 */
+      color: #e68200; /* text-sky-700 */
+      border: 1px solid #f0f9ff; /* border-sky-100 */
+      display: inline-block;
+    }
+    .glass {
+      background: linear-gradient(180deg, rgba(255,255,255,.75), rgba(255,255,255,.55));
+      backdrop-filter: blur(8px);
+    }
+    .nav-link {
+      color: #334155; /* text-slate-700 */
+      transition: color 0.2s;
+    }
+    .nav-link:hover {
+      color: #0284c7; /* text-sky-600 */
+    }
+    .stat {
+      font-size: 2.25rem; /* text-4xl */
+      font-weight: 800; /* font-extrabold */
+      color: #091530; /* text-slate-900 */
+    }
+    .stat-label {
+      font-size: 0.875rem; /* text-sm */
+      color: #d66f01; /* text-slate-500 */
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden">
+  <!-- Header -->
+  <header class=" header fixed top-0 inset-x-0 z-50 bg-white/80 glass border-b border-white/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#" class="flex items-center gap-3">
+            <img src="images/vplogo.png" class="h-9 w-9" alt="">
+          <!-- <div class="h-9 w-9 rounded-xl bg-sky-500 grid place-items-center text-white font-black">VP</div> -->
+          <div class="font-bold tracking-tight text-xl text-amber-600/80">VP SERRANO</div>
+          <p class="constructionServ">Construction Services</p>
+        </a>
+        <nav class="hidden md:flex items-center gap-8">
+          <a class="nav-link hover:text-red-500 transition duration-300 ease-in-out" href="#services">Services</a>
+          <a class="nav-link hover:text-red-500 transition duration-300 ease-in-out" href="#projects">Projects</a>
+          <a class="nav-link hover:text-red-500 transition duration-300 ease-in-out" href="#about">About</a>
+          <a class="nav-link hover:text-red-500 transition duration-300 ease-in-out" href="#testimonials">Testimonials</a>
+          <a class="nav-link hover:text-red-500 transition duration-300 ease-in-out" href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-outline">Get a Quote</a>
+        </nav>
+
+        <div class="hidden md:flex items-center gap-3">
+          <a href="#contact" class="">Call 0967 246 7122</a>
+        </div>
+
+        <button id="menuBtn" class="menuBtn md:hidden inline-flex items-center justify-center h-10 w-10 rounded-xl border border-slate-200">
+          <span id="menuIcon" class="text-2xl font-extrabold p-2" lg:hidden="true">☰</span>
+          <span class="sr-only">Open menu</span>
+        </button>
+      </div>
+    </div>
+    
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200">
+      <div class="p-4 space-y-2">
+        <a class="block nav-link hover:text-red-500" href="#services">Services</a>
+        <a class="block nav-link" href="#projects">Projects</a>
+        <a class="block nav-link" href="#about">About</a>
+        <a class="block nav-link" href="#testimonials">Testimonials</a>
+        <a class="block nav-link" href="#contact">Contact</a>
+        <div class="w-auto pt-2 grid sm:grid-cols-2 gap-2">
+          <a href="#contact" class="btn btn-outline max-w-[150px]">Get a Quote</a>
+          <a href="#contact" class="btn btn-primary max-w-[150px]">Call Now 0967 246 7122</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class=" hero-container relative h-screen bg-gray-800">
+    
+    <!-- Carousel Container -->
+    <div id="hero-carousel" class="relative w-full h-full overflow-hidden"> <!-- ✅ Added overflow-hidden -->
+      
+      <!-- Slide 1 -->
+      <div class="hero-slide absolute inset-0 w-full max-w-full bg-cover bg-center flex items-center justify-center text-center text-white transition-opacity duration-700 ease-in-out opacity-100"
+        style="background-image: url('images/hero1.jpg');">
+
+        <!-- Overlay the image -->
+           <div class="absolute inset-0 bg-black/40"></div>
+      
+        <div class="bg-black bg-opacity-40 p-8 rounded-2xl max-w-lg mx-auto z-20">
+          <h1 class="text-4xl md:text-6xl font-bold mb-1">Welcome to</h1>
+          <h1 class="text-2xl md:text-4xl font-bold">VP Serrano</h1>
+          <p class="text-2xl mb-5">Construction Services</p>
+          <p class="text-lg md:text-xl mb-6">Building your vision, shaping your future.</p>
+          <div class="flex gap-4 justify-center flex-wrap">
+            <a href="#services" class="btn btn-primary bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-2xl shadow-lg">Our Services</a>
+            <a href="#contact" class="btn btn-outline border-2 border-white text-white hover:bg-white hover:text-black px-6 py-3 rounded-2xl shadow-lg">Get a Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="hero-slide absolute inset-0 w-full max-w-full bg-cover bg-center flex items-center justify-center text-center text-white transition-opacity duration-700 ease-in-out opacity-0"
+           style="background-image: url('images/hero2.jpg');">
+           
+           <!-- Overlay the image -->
+           <div class="absolute inset-0 bg-black/40"></div>
+
+        <div class="bg-black bg-opacity-40 p-8 rounded-2xl max-w-lg mx-auto z-20">
+          <h1 class="text-4xl md:text-6xl font-bold mb-4">Quality You Can Trust</h1>
+          <p class="text-lg md:text-xl mb-6">Delivering excellence in every project we build.</p>
+          <div class="flex gap-4 justify-center flex-wrap">
+            <a href="#projects" class="btn btn-primary bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-2xl shadow-lg">View Projects</a>
+            <a href="#about" class="btn btn-outline border-2 border-white text-white hover:bg-white hover:text-black px-6 py-3 rounded-2xl shadow-lg">About Us</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="hero-slide absolute inset-0 w-full max-w-full bg-cover bg-center flex items-center justify-center text-center text-white transition-opacity duration-700 ease-in-out opacity-0"
+           style="background-image: url('images/hero3.jpg');">
+        <div class="bg-black bg-opacity-40 p-8 rounded-2xl max-w-lg mx-auto">
+          <h1 class="text-4xl md:text-6xl font-bold mb-4">Innovating for Tomorrow</h1>
+          <p class="text-lg md:text-xl mb-6">Sustainable solutions for modern infrastructure.</p>
+          <div class="flex gap-4 justify-center flex-wrap">
+            <a href="#services" class="btn btn-primary bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-2xl shadow-lg">Explore Services</a>
+            <a href="#contact" class="btn btn-outline border-2 border-white text-white hover:bg-white hover:text-black px-6 py-3 rounded-2xl shadow-lg">Contact Us</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Dots -->
+      <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex space-x-3">
+        <button class="dot w-4 h-4 bg-white rounded-full opacity-75 hover:opacity-100 transition"></button>
+        <button class="dot w-4 h-4 bg-white rounded-full opacity-50 hover:opacity-100 transition"></button>
+        <button class="dot w-4 h-4 bg-white rounded-full opacity-50 hover:opacity-100 transition"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <div class="max-w-7xl mx-auto px-2 py-2">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="tag text-2xl font-bold">What We Do</span>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold">End-to-End Construction Services</h2>
+        <p class="mt-3 text-slate-600">From planning and design through construction and maintenance, we handle every step with meticulous attention to safety and quality.</p>
+      </div>
+
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Service Card -->
+        <article class="card" data-aos="zoom-in">
+          <img class="h-40 w-full object-cover rounded-xl" src="images/gencontact.jpg" alt="General Contracting"/>
+          <h3 class="mt-4 font-bold text-xl">General Contracting</h3>
+          <p class="mt-2 text-slate-600">Comprehensive project delivery with transparent cost control, reliable scheduling, and safety-first site management.</p>
+        </article>
+        <article class="card" data-aos="zoom-in">
+          <img class="h-40 w-full object-cover rounded-xl" src="images/design.jpg" alt="Design & Build"/>
+          <h3 class="mt-4 font-bold text-xl">Design & Build</h3>
+          <p class="mt-2 text-slate-600">Integrated architecture, engineering, and construction for faster timelines and seamless coordination.</p>
+        </article>
+        <article class="card" data-aos="zoom-in">
+          <img class="h-40 w-full object-cover rounded-xl" src="images/renov.jpg" alt="Renovation & Fit-Out"/>
+          <h3 class="mt-4 font-bold text-xl">Renovation & Fit-Out</h3>
+          <p class="mt-2 text-slate-600">Office, retail, and residential improvements with minimal downtime and impeccable finishes.</p>
+        </article>
+        <article class="card" data-aos="zoom-in">
+          <img class="h-40 w-full object-cover rounded-xl" src="images/civil.jpg" alt="Civil & Structural"/>
+          <h3 class="mt-4 font-bold text-xl">Civil & Structural</h3>
+          <p class="mt-2 text-slate-600">Roadworks, foundations, and structural builds designed for safety, resilience, and longevity.</p>
+        </article>
+        <article class="card" data-aos="zoom-in">
+          <img class="h-40 w-full object-cover rounded-xl" src="images/mep.jpg" alt="MEP Engineering"/>
+          <h3 class="mt-4 font-bold text-xl">MEP Engineering</h3>
+          <p class="mt-2 text-slate-600">Mechanical, electrical, and plumbing systems engineered for efficiency and easy maintenance.</p>
+        </article>
+        <article class="card" data-aos="zoom-in">
+          <img class="h-40 w-full object-cover rounded-xl" src="images/fm.jpg" alt="Facilities Maintenance"/>
+          <h3 class="mt-4 font-bold text-xl">Facilities Maintenance</h3>
+          <p class="mt-2 text-slate-600">Planned and reactive maintenance programs to keep your assets performing at their best.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+<!-- Featured Projects -->
+<section id="projects" class="relative section bg-[url('images/cover1.jpg')] 
+              bg-cover bg-center bg-no-repeat bg-fixed">
+ <!-- Overlay the image-->
+  <div class="absolute inset-0 bg-black/30"></div>
+
+<div class=" feature-projects max-w-7xl mx-auto">
+    <div class="flex items-end justify-between flex-wrap gap-4" data-aos="fade-right"><div>
+        <h2 class="mt-3 text-white text-3xl sm:text-4xl font-extrabold">Featured Projects</h2>
+        <p class="mt-3 text-slate-50 max-w-2xl">A snapshot of our recent residential, commercial, and infrastructure builds—delivered safely and on schedule.</p>
+    </div>
+    <a href="#contact" class="btn btn-outline bg-white text-orange-500">Start Your Project</a>
+</div>
+
+
+<div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<article class="card group">
+<div class="relative cursor-pointer project" 
+    data-images='["images/res1.jpg",
+                "images/res2.jpg",
+                "images/res3.jpg",
+                "images/res4.jpg",
+                "images/res5.jpg"
+                ]'>
+
+    <img class="h-auto w-full object-cover rounded-md" 
+    src="images/res5.jpg" 
+    alt="Highline Residences"/>
+
+    <button class="absolute bottom-3 right-3 bg-black text-white text-sm px-4 py-1 rounded-lg shadow-md hover:bg-gray-800">
+    View More
+  </button>
+  
+</div>
+    <span class="mt-4 font-normal text-lg">Residential</span>
+    <h3 class="mt-4 font-bold text-xl">Highline Residences</h3>
+    <p class="mt-2 text-slate-600">12-storey condominium, BGC — structural, architectural, and full MEP works.</p>
+</article>
+
+
+<article class="card group">
+<div class="relative cursor-pointer project" 
+     data-images='["images/comm1.jpg",
+                    "images/comm2.jpg","images/comm3.jpg","images/comm4.jpg"]'>
+
+    <img class="h-auto w-full object-cover rounded-lg" 
+    src="images/comm4.jpg" 
+    alt="Arcadia Office Park"/>
+
+    <button class="absolute bottom-3 right-3 bg-black text-white text-sm px-4 py-1 rounded-lg shadow-md hover:bg-gray-800">
+      View More
+    </button>
+
+</div>
+    <span class="mt-4 font-normal text-lg">Commercial</span>
+    <h3 class="mt-4 font-bold text-xl">Arcadia Office Park</h3>
+    <p class="mt-2 text-slate-600">4-building office campus with precast panels and energy-efficient systems.</p>
+</article>
+
+
+<article class="card group">
+<div class="relative cursor-pointer project" 
+     data-images='["images/inf1.jpg","images/inf2.jpg","images/inf3.jpg"]'>
+
+  <!-- Background image -->
+  <img class="h-auto w-full object-cover rounded-lg" 
+       src="images/inf3.jpg" 
+       alt="SkyBridge Flyover"/>
+
+  <!-- Button on top of the image -->
+  <button class="absolute bottom-3 right-3 bg-black text-white text-sm px-4 py-1 rounded-lg shadow-md hover:bg-gray-800">
+    View More
+  </button>
+</div>
+
+    <span class="mt-4 font-normal text-lg">Infrastructure</span>
+    <h3 class="mt-4 font-bold text-xl">SkyBridge Flyover</h3>
+    <p class="mt-2 text-slate-600">600m urban flyover with seismic detailing and smart traffic integration.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- Lightbox Modal -->
+<div id="lightbox" class="fixed inset-0 bg-black bg-opacity-80 hidden items-center justify-center z-50">
+  <button id="closeLightbox" class="absolute top-4 right-4 text-white text-3xl hover:text-red-700">&times;</button>
+  <div class="relative w-11/12 md:w-3/4 lg:w-1/2">
+    <img id="lightboxImage" src="" alt="Project Image" class="w-full h-auto rounded-lg">
+    <button id="prevImage" class="hover:bg-black rounded-full absolute top-1/2 left-0 text-white text-3xl px-3">&#10094;</button>
+    <button id="nextImage" class="hover:bg-black rounded-full absolute top-1/2 right-0 text-white text-3xl px-3">&#10095;</button>
+  </div>
+</div>
+
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="max-w-7xl mx-auto p-10 grid lg:grid-cols-2 gap-10 items-center">
+      <div data-aos="fade-right">
+        <span class="tag text-lg font-bold">Who We Are</span>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold">Quality, Safety, and Transparency</h2>
+        <p class="mt-4 text-slate-600">Founded in 2009, <strong>VP Serrano Construction Services</strong> has grown from a small team into a full-service construction company serving residential, commercial, and public sector clients nationwide. Our culture centers on safety, craftsmanship, and clear communication.</p>
+        <ul class="mt-6 space-y-3 text-slate-700">
+          <li>• PCAB Licensed, ISO-aligned processes</li>
+          <li>• Dedicated in-house project management</li>
+          <li>• Established supplier network and vetted subcontractors</li>
+          <li>• Transparent progress tracking and billing</li>
+        </ul>
+        <div class="mt-6 flex gap-3">
+          <a class="btn btn-primary" href="#contact">Get a Free Estimate</a>
+          <a class="btn btn-outline" href="#projects">Browse Projects</a>
+        </div>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-6" data-aos="fade-left">
+        <div class="card">
+          <div class="stat">4.9★</div>
+          <div class="stat-label">Client Satisfaction</div>
+          <p class="mt-2 text-slate-600 text-sm">Based on post-project surveys and repeat business.</p>
+        </div>
+        <div class="card">
+          <div class="stat">1M+ hrs</div>
+          <div class="stat-label">Without Lost-Time Incident</div>
+          <p class="mt-2 text-slate-600 text-sm">Safety is our top priority on every site.</p>
+        </div>
+        <div class="card">
+          <div class="stat">40%</div>
+          <div class="stat-label">Average Faster Delivery</div>
+          <p class="mt-2 text-slate-600 text-sm">With our design-build approach.</p>
+        </div>
+        <div class="card">
+          <div class="stat">₱2.4B</div>
+          <div class="stat-label">Total Project Value</div>
+          <p class="mt-2 text-slate-600 text-sm">Across residential, commercial, and infrastructure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="section relative bg-fixed bg-cover bg-center bg-no-repeat bg-white bg-[url('images/cover2.jpg')]">
+    <!-- Overlay the image-->
+  <div class="absolute inset-0 bg-black/40"></div>
+
+    <div class="max-w-7xl mx-auto px-4 p-8" data-aos="zoom-in">
+      <div class="text-center max-w-2xl mx-auto">
+        <span class="tag text-xl font-bold">What Clients Say</span>
+        <h2 class="mt-3 text-white text-3xl sm:text-4xl font-extrabold">Proven by Our Partners</h2>
+        <p class="mt-3 text-white text-slate-600">We build long-term relationships by delivering consistent quality.</p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <figure class="card">
+          <blockquote class="text-slate-700">“<strong>VP Serrano Construction Services</strong> delivered our office fit-out two weeks early without a single punch-list item. Truly professional.”</blockquote>
+          <figcaption class="mt-4 font-semibold text-orange-500">— Maria Santos, COO, FinOne</figcaption>
+        </figure>
+        <figure class="card">
+          <blockquote class="text-slate-700">“Transparent reports and excellent workmanship. Our condominium project finished on budget.”</blockquote>
+          <figcaption class="mt-4 font-semibold text-orange-500">— Engr. Carlo Dela Cruz, Project Director</figcaption>
+        </figure>
+        <figure class="card">
+          <blockquote class="text-slate-700">“From permits to handover, their team handled everything seamlessly.”</blockquote>
+          <figcaption class="mt-4 font-semibold text-orange-500">— Grace Lim, Property Developer</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Strip -->
+  <section class="py-14 bg-gradient-to-r from-sky-500 to-blue-600 text-white" data-aos="flip-up">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+      <h3 class="text-2xl font-extrabold">Ready to build? Let's discuss your project.</h3>
+      <a href="#contact" class="btn bg-white text-sky-700 font-bold">Get a Free Quote</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="contact-us max-w-7xl mx-auto p-8 grid lg:grid-cols-2 gap-10" data-aos="zoom-out">
+      <div>
+        <span class="tag text-2xl font-bold">Contact Us</span>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold">Tell us about your project</h2>
+        <p class="mt-3 text-slate-600">Send us your details and we'll get back within 1 business day.</p>
+        <div class="mt-6 card">
+          <h4 class="font-bold">Head Office</h4>
+          <p class="text-slate-600 mt-1">Shiro Residences, Taal Ext., Umali Subd. Batong Malake, Los Baños, Laguna</p>
+          <div class="mt-3 text-slate-700"><strong>Mobile:</strong> 0967 246 7122 / 0908 885 9848 / 0998 542 0138 </div>
+          <div class="text-slate-700"><strong>Email:</strong> jewelprimehomes2@yahoo.com</div>
+          <div class="text-slate-700"><strong>Website:</strong> www.vpserrano.ph</div>
+          <div class="mt-2 text-sm text-black-500">Mon–Fri, 8:00 AM – 5:00 PM (PH)</div>
+        </div>
+      </div>
+
+      <form id="quoteForm" class="bg-gray-500/20 max-w-lg mx-auto space-y-4 p-5 rounded-[10px]" action="" method="POST">
+        <div class="grid sm:grid-cols-2 gap-4 p-4 rounded-xl">
+          <div>
+            <label class="block text-sm font-medium">Full Name</label>
+            <input required name="name" type="text" class="mt-1 w-full rounded p-2 border-slate-300 focus:ring-2 focus:ring-sky-500" placeholder=" Full Name" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium">Email</label>
+            <input required name="email" type="email" class="mt-1  w-full rounded p-2 border-slate-300 focus:ring-2 focus:ring-sky-500" placeholder="you@gmail.com" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium">Phone</label>
+            <input required name="phone" type="tel" class="mt-1  w-full rounded p-2 border-slate-300 focus:ring-2 focus:ring-sky-500" placeholder="09xx xxx xxxx" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium">Service</label>
+            <select name="service" class="mt-1  w-full rounded p-2 border-slate-300 focus:ring-2 focus:ring-sky-500">
+              <option>General Contracting</option>
+              <option>Design & Build</option>
+              <option>Renovation & Fit-Out</option>
+              <option>Civil & Structural</option>
+              <option>MEP Engineering</option>
+              <option>Facilities Maintenance</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-sm font-medium">Project Location</label>
+            <input name="location" type="text" class="mt-1  w-full rounded p-2 border-slate-300 focus:ring-2 focus:ring-sky-500" placeholder="City / Address" />
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-sm font-medium">Message</label>
+            <textarea required name="message" rows="4" class="mt-1  w-full rounded p-2 border-slate-300 focus:ring-2 focus:ring-sky-500" placeholder="Message"></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn bg-sky-600 hover:bg-sky-700 mt-4 w-full p-2 rounded text-white">Send Request</button>
+      </form>
+
+    </div>
+
+    <section id="map" class="my-10">
+      <h2 class="text-3xl font-bold mb-4 text-center">Our Location</h2>
+      <div class="w-full h-96">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d47781.23753213807!2d121.1833292!3d14.2169416!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bd60b7f81c980b%3A0x1038371755df05a2!2sUmali%20Subdivision!5e1!3m2!1sen!2sph!4v1756373191696!5m2!1sen!2sph" 
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        
+      </div>
+  </section>
+</section>
+
+  <!-- Footer -->
+  <footer class="pt-16 pb-10 bg-white border-t border-slate-200 py-6">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-10">
+      <div>
+        <div class="flex items-center gap-3">
+          <!-- <div class="h-9 w-9 rounded-xl bg-sky-500 grid place-items-center text-white font-black">VP</div> -->
+          <img src="images/vplogo.png" alt="" class="h-9 w-9">
+          <div class="font-extrabold tracking-tight text-xl text-amber-600/80">VP SERRANO</div>
+          <p class="constructionServ">Construction Services</p>
+        </div>
+        <p class="mt-3 text-slate-600">Design • Build • Maintain</p>
+      </div>
+      <div>
+        <h5 class="font-bold mb-3">Company</h5>
+        <ul class="space-y-2 text-slate-600">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-bold mb-3">Support</h5>
+        <ul class="space-y-2 text-slate-600">
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Privacy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-bold mb-3">Get in touch</h5>
+        <p class="text-slate-600 email">jewelprimehomes2@yahoo.com</p>
+        <p class="text-slate-600">+63 917 123 4567</p>
+        <p class="text-slate-500 text-sm mt-2">©2024-<span id="year"></span> VP SERRANO. All rights reserved.</p>
+    
+    <section id="social" class="text-black py-1">
+        <div class="container text-left">
+            <div class="flex space-x-6">
+            <a href="https://facebook.com" target="_blank" 
+            class="text-blue-600 hover:text-blue-500 text-2xl">
+                <i class="fa-brands fa-square-facebook"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" 
+            class="text-pink-600 hover:text-pink-500 text-2xl">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" 
+            class="text-blue-600 hover:text-blue-400 text-2xl">
+               <i class="fa-brands fa-linkedin"></i>
+            </a>
+            
+            </div>
+        </div>
+    </section>
+    
+    
+    </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+<script src="js/index.js"></script>
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,  // animation duration (1s)
+    once: false       // animate only once
+  });
+</script>
+</body>
+</html>
+
+    
