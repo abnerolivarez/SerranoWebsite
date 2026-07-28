@@ -1,0 +1,27 @@
+
+html, body {
+  width: 100%;
+  overflow-x: hidden !important;
+}
+
+.constructionServ {
+    display: flex;
+    font-size: 0.7rem; /* Smaller font size */
+    color: #555; /* Subtle color */
+    margin-top: 1.8rem; /* Adjust spacing */
+    margin-left: -8.2rem;
+}
+
+.her-container .her-slide{
+    width: 100%;
+}
+.feature-projects{
+    padding: 5rem;
+    margin-top: -6rem;
+}
+
+
+
+
+
+
